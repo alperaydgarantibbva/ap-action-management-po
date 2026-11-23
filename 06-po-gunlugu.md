@@ -6,6 +6,36 @@ Bu dosya asistanın hafızasıdır: dün ne konuşulduğunu buradan hatırlar, a
 
 ---
 
+## 2026-11-23 — Sabah brifingi (issue #54)
+
+**Brifingte söylenenler:**
+- Bugün Pazartesi. Kayıtlı tören yok, tören takvimi hâlâ şablon değerlerinde [teyit edilmedi].
+- Geri sayılacak teslim yok, MVP1 hedef tarihi yazılmamış.
+- "Bu haftanın tek önceliği" sorusu (#52, #53) ikinci kez cevapsız kaldı. Bugün E başlığına taşındı.
+- K-08 63 gündür, D-01 84 gündür, D-02 94 gündür bekliyor. S-001 94 gündür Taslak. Alper'den son içerik 2026-09-21'de geldi (63 gün önce).
+- 21 paydaşa Kasım güncellemesi gittiğine dair kayıt yok [teyit edilmedi]; ay bitmesine 7 gün var.
+
+**Sorular ve cevaplar:**
+1. S: Brifingde soru sormayı bırakıp yalnızca 3 satırlık durum notu yazayım mı? (evet/hayır, ilk kez)
+   C: *Cevap bekleniyor*
+
+**Bu brifingte asistanın yaptıkları (cevap beklemeden):**
+- `05-riskler-engeller.md` → "tek öncelik" sorusu E başlığına taşındı (tablo 72'den 73 satıra, E 5). Bekleme süreleri bugüne çekildi (D-01 84 gün, D-02 94 gün, K-08 63 gün).
+- Alper'in son commit'lerinde günlüğe yazılmış yeni cevap yok (son Alper commit'i 05ab867, 2026-09-21). #52 ve #53'te yorum yok.
+- Yeni taslak üretilmedi.
+
+**Bu cevaplardan çıkacak güncellemeler:**
+- "evet" gelirse brifingler Sorular bölümü olmadan, 3 satırlık durum notu olarak açılacak; `ASISTAN.md`'ye kural olarak eklenmesi Alper'e önerilecek.
+- "hayır" gelirse mevcut format sürecek.
+- Cevap gelmezse Cuma (2026-11-27) ikinci kez sorulacak; yine cevap gelmezse Pazartesi (2026-11-30) I başlığına taşınacak.
+
+**Açık kalanlar:**
+- Yukarıdaki 1 soru. Cevap bekleniyor. Bir sonraki brifing Cuma (2026-11-27).
+- Cron (`1-5` → `1,5`) değişikliği Alper'de.
+- Onay beklemeden üretilen çıktılar (önceki kayıtlardaki liste) "onaylanmadı" işaretli duruyor.
+
+---
+
 ## 2026-11-20 — Sabah brifingi (issue #53)
 
 **Brifingte söylenenler:**
