@@ -33,7 +33,7 @@
 
 *D-01, Alper'in 2026-09-04'te yüklediği `03-toplantilar/20260831-Architecture.md` notundan asistan tarafından çıkarıldı; kararın kimde olduğu notta yazmıyor, 2026-09-07'de soruldu. Alper onaylamadı.*
 
-**Bekleme süreleri (2026-12-04 itibarıyla):** D-01 95 gün, D-02 105 gün, K-08 74 gün. R-01 ve R-02/R-03 de 95 gündür teyit almamış durumda. Karar sahibi yazılı olmayan tek madde D-01; sorusu iki kez cevapsız kaldığı için 2026-09-18'de bekleyen sorular tablosuna taşındı.
+**Bekleme süreleri (2026-12-07 itibarıyla):** D-01 98 gün, D-02 108 gün, K-08 77 gün. R-01 ve R-02/R-03 de 98 gündür teyit almamış durumda. Karar sahibi yazılı olmayan tek madde D-01; sorusu iki kez cevapsız kaldığı için 2026-09-18'de bekleyen sorular tablosuna taşındı.
 
 ## Kapsam dokümanı v2 karar noktaları (K-01…K-17)
 
@@ -86,6 +86,9 @@
 
 *Asistanın sorduğu ama cevaplanmamış sorular buraya düşer. Tamamı Alper'e sorulmuştur.*
 
+> **2026-12-07:** Tablo 75 satırda. "Aralık paydaş notunun 3 cümlelik taslağını yazayım mı?" sorusu
+> (2026-11-30, 2026-12-04) ikinci kez cevapsız kaldığı için F başlığına taşındı; artık brifingte sorulmuyor.
+>
 > **2026-11-30:** Tablo 74 satırda. "Brifingi soru sormadan yalnızca 3 satırlık durum notu olarak yazayım mı?"
 > sorusu (2026-11-23, 2026-11-27) ikinci kez cevapsız kaldığı için I başlığına taşındı; artık brifingte sorulmuyor.
 >
@@ -239,7 +242,7 @@
 | 2026-09-28 | Bu haftanın tek önceliği K-08 kararı olsun mu? (2 kez soruldu; 2026-09-30'da tabloya taşındı) |
 | 2026-11-16 | Bu haftanın tek önceliği hangisi: K-08 / S-001 / paydaş / hiçbiri? (2 kez soruldu; 2026-11-23'te tabloya taşındı) |
 
-### F. Paydaş iletişimi (7 soru)
+### F. Paydaş iletişimi (8 soru)
 
 *Cevaplanmazsa: 21 paydaşın "son iletişim" sütunu boş kalır, aylık bilgilendirme sayacı başlamaz.*
 
@@ -252,6 +255,7 @@
 | 2026-09-24 | Kapsam dokümanı v2 ekiple ya da paydaşlarla paylaşıldı mı? (2 kez soruldu; 2026-09-28'de tabloya taşındı) |
 | 2026-10-02 | Ekim paydaş notunu (3 cümle) `04-raporlar/` altına taslak olarak yazayım mı? (2 kez soruldu; 2026-10-06'da tabloya taşındı — yazılmadı) |
 | 2026-11-09 | Kasım'da paydaşlardan herhangi birine proje güncellemesi gitti mi? (2 kez soruldu; 2026-11-16'da tabloya taşındı — paydaşlar.md "Son iletişim" sütunu boş) |
+| 2026-11-30 | Aralık paydaş notunun 3 cümlelik taslağını `04-raporlar/` altına yazayım mı? (2 kez soruldu; 2026-12-07'de tabloya taşındı — taslak yazılmadı) |
 
 ### G. Proje tanımı ve prototip kapsamı (4 soru)
 
