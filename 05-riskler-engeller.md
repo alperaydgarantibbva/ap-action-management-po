@@ -33,7 +33,7 @@
 
 *D-01, Alper'in 2026-09-04'te yüklediği `03-toplantilar/20260831-Architecture.md` notundan asistan tarafından çıkarıldı; kararın kimde olduğu notta yazmıyor, 2026-09-07'de soruldu. Alper onaylamadı.*
 
-**Bekleme süreleri (2026-12-11 itibarıyla):** D-01 102 gün, D-02 112 gün, K-08 81 gün. R-01 ve R-02/R-03 de 102 gündür teyit almamış durumda. Karar sahibi yazılı olmayan tek madde D-01; sorusu iki kez cevapsız kaldığı için 2026-09-18'de bekleyen sorular tablosuna taşındı.
+**Bekleme süreleri (2026-12-14 itibarıyla):** D-01 105 gün, D-02 115 gün, K-08 84 gün. R-01 ve R-02/R-03 de 105 gündür teyit almamış durumda. Karar sahibi yazılı olmayan tek madde D-01; sorusu iki kez cevapsız kaldığı için 2026-09-18'de bekleyen sorular tablosuna taşındı.
 
 ## Kapsam dokümanı v2 karar noktaları (K-01…K-17)
 
@@ -87,6 +87,10 @@
 
 *Asistanın sorduğu ama cevaplanmamış sorular buraya düşer. Tamamı Alper'e sorulmuştur.*
 
+> **2026-12-14:** Tablo 76 satırda. "Yılbaşı haftasında (2026-12-28, 2027-01-01) brifing açmayayım mı?" sorusu
+> (2026-12-07, 2026-12-11) ikinci kez cevapsız kaldığı için I başlığına taşındı; artık brifingte sorulmuyor.
+> Yılbaşı haftasında brifingler K-002'ye göre açılacak.
+>
 > **2026-12-07:** Tablo 75 satırda. "Aralık paydaş notunun 3 cümlelik taslağını yazayım mı?" sorusu
 > (2026-11-30, 2026-12-04) ikinci kez cevapsız kaldığı için F başlığına taşındı; artık brifingte sorulmuyor.
 >
@@ -299,7 +303,7 @@
 | 2026-10-19 | Proje şu an askıda mı? (2 kez soruldu; 2026-10-26'da tabloya taşındı — cevaba göre K-08 notu veya brifing sıklığı değişecekti) |
 | 2026-11-02 | K-08 Kasım'da gündemde mi? (2 kez soruldu; 2026-11-09'da tabloya taşındı — K-08 49 gündür bekliyor) |
 
-### I. Brifing kanalı (10 soru)
+### I. Brifing kanalı (11 soru)
 
 *Cevaplanmazsa: brifingin gün/saat/sıklığı varsayımla yürümeye devam eder. #7–#15 arası dokuz brifing cevapsız.*
 
@@ -315,6 +319,7 @@
 | 2026-10-12 | Bu brifingi okuyor musun? ("+" yeterli; 2 kez soruldu; 2026-10-19'da tabloya taşındı) |
 | 2026-10-26 | Cevap gelene kadar brifingi yalnızca Pazartesi açayım mı? (2 kez soruldu; 2026-11-02'de tabloya taşındı — K-002 Pazartesi/Cuma olarak sürüyor) |
 | 2026-11-23 | Brifingte soru sormayı bırakıp yalnızca 3 satırlık durum notu yazayım mı? (2 kez soruldu; 2026-11-30'da tabloya taşındı — mevcut format sürüyor) |
+| 2026-12-07 | Yılbaşı haftasında (2026-12-28, 2027-01-01) brifing açmayayım mı? (2 kez soruldu; 2026-12-14'te tabloya taşındı — brifingler K-002'ye göre sürüyor) |
 
 ## Kapanmış maddeler
 
@@ -326,4 +331,4 @@
 
 ---
 
-*Son güncelleme: 2026-12-11*
+*Son güncelleme: 2026-12-14*

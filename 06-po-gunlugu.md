@@ -6,6 +6,35 @@ Bu dosya asistanın hafızasıdır: dün ne konuşulduğunu buradan hatırlar, a
 
 ---
 
+## 2026-12-14 — Sabah brifingi (issue #60)
+
+**Brifingte söylenenler:**
+- Bugün Pazartesi. Kayıtlı tören yok, tören takvimi hâlâ şablon değerlerinde [teyit edilmedi].
+- Geri sayılacak teslim yok, MVP1 hedef tarihi yazılmamış. Yılbaşı haftasına (2026-12-28) 14 gün var.
+- "Yılbaşı haftası brifing" sorusu (#58, #59) ikinci kez cevapsız kaldı. Bugün I başlığına taşındı; yılbaşı haftasında brifingler K-002'ye göre açılacak.
+- K-08 84 gündür, D-01 105 gündür, D-02 115 gündür bekliyor. S-001 115 gündür Taslak. Alper'den son içerik 2026-09-21'de geldi (84 gün önce).
+
+**Sorular ve cevaplar:**
+1. S: Proje 2027 Ocak'ta da bu repoda takip edilecek mi? (evet/hayır, ilk kez)
+   C: *Cevap bekleniyor*
+
+**Bu brifingte asistanın yaptıkları (cevap beklemeden):**
+- `05-riskler-engeller.md` → yılbaşı haftası sorusu I başlığına taşındı (tablo 75'ten 76 satıra, I 11). Bekleme süreleri bugüne çekildi (D-01 105 gün, D-02 115 gün, K-08 84 gün).
+- Alper'in son commit'lerinde günlüğe yazılmış yeni cevap yok (son Alper commit'i 05ab867, 2026-09-21). #58 ve #59'da yorum yok.
+- Yeni taslak üretilmedi.
+
+**Bu cevaplardan çıkacak güncellemeler:**
+- "evet" gelirse brifingler K-002'ye göre sürecek; Ocak'ın ilk brifinginde K-08 için karar notu önerilecek.
+- "hayır" gelirse brifinglerin durdurulması Alper'e önerilecek (cron değişikliği Alper'de).
+- Cevap gelmezse Cuma (2026-12-18) ikinci kez sorulacak; yine cevap gelmezse Pazartesi (2026-12-21) G başlığına taşınacak.
+
+**Açık kalanlar:**
+- Yukarıdaki 1 soru. Cevap bekleniyor. Bir sonraki brifing Cuma (2026-12-18).
+- Cron (`1-5` → `1,5`) değişikliği Alper'de.
+- Onay beklemeden üretilen çıktılar (önceki kayıtlardaki liste) "onaylanmadı" işaretli duruyor.
+
+---
+
 ## 2026-12-11 — Sabah brifingi (issue #59)
 
 **Brifingte söylenenler:**
