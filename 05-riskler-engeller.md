@@ -33,7 +33,7 @@
 
 *D-01, Alper'in 2026-09-04'te yüklediği `03-toplantilar/20260831-Architecture.md` notundan asistan tarafından çıkarıldı; kararın kimde olduğu notta yazmıyor, 2026-09-07'de soruldu. Alper onaylamadı.*
 
-**Bekleme süreleri (2026-12-14 itibarıyla):** D-01 105 gün, D-02 115 gün, K-08 84 gün. R-01 ve R-02/R-03 de 105 gündür teyit almamış durumda. Karar sahibi yazılı olmayan tek madde D-01; sorusu iki kez cevapsız kaldığı için 2026-09-18'de bekleyen sorular tablosuna taşındı.
+**Bekleme süreleri (2026-12-18 itibarıyla):** D-01 109 gün, D-02 119 gün, K-08 88 gün. R-01 ve R-02/R-03 de 109 gündür teyit almamış durumda. Karar sahibi yazılı olmayan tek madde D-01; sorusu iki kez cevapsız kaldığı için 2026-09-18'de bekleyen sorular tablosuna taşındı.
 
 ## Kapsam dokümanı v2 karar noktaları (K-01…K-17)
 
@@ -81,6 +81,7 @@
 | 2026-11-23 – 2026-11-27 | Repoya Alper'den içerik gelmedi (son içerik 05ab867, 2026-09-21; 67 gün). Hiçbir karar verilmedi: K-08 67, D-01 88, D-02 98 gündür açık. S-001 98 gündür Taslak. 21 paydaşa Kasım güncellemesi gittiğine dair kayıt yok [teyit edilmedi]. Brifingler #54 ve #55 açıldı; #54 yorumsuz. "Brifingi 3 satırlık nota çevireyim mi?" sorusu 2026-11-27'de ikinci kez soruldu. Asistan bu hafta yeni taslak üretmedi. |
 | 2026-11-30 – 2026-12-04 | Repoya Alper'den içerik gelmedi (son içerik 05ab867, 2026-09-21; 74 gün). Hiçbir karar verilmedi: K-08 74, D-01 95, D-02 105 gündür açık. S-001 105 gündür Taslak. 21 paydaşa Kasım güncellemesi gittiğine dair kayıt yok [teyit edilmedi]. Brifingler #56 ve #57 açıldı; #56 yorumsuz. "Aralık paydaş notu taslağını yazayım mı?" sorusu 2026-12-04'te ikinci kez soruldu. Asistan bu hafta yeni taslak üretmedi. |
 | 2026-12-07 – 2026-12-11 | Repoya Alper'den içerik gelmedi (son içerik 05ab867, 2026-09-21; 81 gün). Hiçbir karar verilmedi: K-08 81, D-01 102, D-02 112 gündür açık. S-001 112 gündür Taslak. 21 paydaşa güncelleme gittiğine dair kayıt yok [teyit edilmedi]. Brifingler #58 ve #59 açıldı; #58 yorumsuz. "Yılbaşı haftası brifing açılmasın mı?" sorusu 2026-12-11'de ikinci kez soruldu. Asistan bu hafta yeni taslak üretmedi. |
+| 2026-12-14 – 2026-12-18 | Repoya Alper'den içerik gelmedi (son içerik 05ab867, 2026-09-21; 88 gün). Hiçbir karar verilmedi: K-08 88, D-01 109, D-02 119 gündür açık. S-001 119 gündür Taslak. 21 paydaşa güncelleme gittiğine dair kayıt yok [teyit edilmedi]. Brifingler #60 ve #61 açıldı; #60 yorumsuz. "Proje 2027 Ocak'ta da bu repoda takip edilecek mi?" sorusu 2026-12-18'de ikinci kez soruldu. Asistan bu hafta yeni taslak üretmedi. |
 | 2026-09-21 – 2026-09-25 | Alper 2026-09-21'de `03-toplantilar/AccountPlanning-Kapsam-v2.html`'i yükledi (commit 05ab867) — 4 Eylül'den beri ilk içerik. Doküman 5 epic'i doğruluyor, 17 karar noktası (K-01…K-17) ve tarihsiz üç fazlı yol haritası getiriyor. Hafta içinde hiçbir karar verilmedi; D-01 (25 gün) ve D-02 (35 gün) kapanmadı, doküman ikisini de kapatmıyor. S-001 35 gündür Taslak. Brifingler (#27–#31) yorumsuz. Asistan K-01…K-17 tablosunu ve R-03 sayılarını onay beklemeden işledi. |
 
 ## Cevap bekleyen sorular
