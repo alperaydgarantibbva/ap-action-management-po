@@ -33,7 +33,7 @@
 
 *D-01, Alper'in 2026-09-04'te yüklediği `03-toplantilar/20260831-Architecture.md` notundan asistan tarafından çıkarıldı; kararın kimde olduğu notta yazmıyor, 2026-09-07'de soruldu. Alper onaylamadı.*
 
-**Bekleme süreleri (2026-12-18 itibarıyla):** D-01 109 gün, D-02 119 gün, K-08 88 gün. R-01 ve R-02/R-03 de 109 gündür teyit almamış durumda. Karar sahibi yazılı olmayan tek madde D-01; sorusu iki kez cevapsız kaldığı için 2026-09-18'de bekleyen sorular tablosuna taşındı.
+**Bekleme süreleri (2026-12-21 itibarıyla):** D-01 112 gün, D-02 122 gün, K-08 91 gün. R-01 ve R-02/R-03 de 112 gündür teyit almamış durumda. Karar sahibi yazılı olmayan tek madde D-01; sorusu iki kez cevapsız kaldığı için 2026-09-18'de bekleyen sorular tablosuna taşındı.
 
 ## Kapsam dokümanı v2 karar noktaları (K-01…K-17)
 
@@ -88,6 +88,10 @@
 
 *Asistanın sorduğu ama cevaplanmamış sorular buraya düşer. Tamamı Alper'e sorulmuştur.*
 
+> **2026-12-21:** Tablo 77 satırda. "Proje 2027 Ocak'ta da bu repoda takip edilecek mi?" sorusu
+> (2026-12-14, 2026-12-18) ikinci kez cevapsız kaldığı için G başlığına taşındı; artık brifingte sorulmuyor.
+> Brifingler K-002'ye göre sürüyor.
+>
 > **2026-12-14:** Tablo 76 satırda. "Yılbaşı haftasında (2026-12-28, 2027-01-01) brifing açmayayım mı?" sorusu
 > (2026-12-07, 2026-12-11) ikinci kez cevapsız kaldığı için I başlığına taşındı; artık brifingte sorulmuyor.
 > Yılbaşı haftasında brifingler K-002'ye göre açılacak.
@@ -263,7 +267,7 @@
 | 2026-11-09 | Kasım'da paydaşlardan herhangi birine proje güncellemesi gitti mi? (2 kez soruldu; 2026-11-16'da tabloya taşındı — paydaşlar.md "Son iletişim" sütunu boş) |
 | 2026-11-30 | Aralık paydaş notunun 3 cümlelik taslağını `04-raporlar/` altına yazayım mı? (2 kez soruldu; 2026-12-07'de tabloya taşındı — taslak yazılmadı) |
 
-### G. Proje tanımı ve prototip kapsamı (4 soru)
+### G. Proje tanımı ve prototip kapsamı (5 soru)
 
 *Cevaplanmazsa: `vizyon.md` kapsam sınırı ve prototip çalışmasının backlog'daki yeri belirsiz kalır.*
 
@@ -273,6 +277,7 @@
 | 2026-08-25 | accountplanning.ai üzerinde yayınlanacak prototip için hedef tarih var mı? (2 kez soruldu) |
 | 2026-08-27 | Action Engine prototipi ekibin geliştirme kapsamında mı, hizalanma amaçlı ayrı bir çalışma mı? (2 kez soruldu) |
 | 2026-09-10 | 31 Ağustos Architecture notundaki uçtan uca akışı tek sayfalık şemaya ben çevireyim mi? (2 kez soruldu; 2026-09-14'te tabloya taşındı) |
+| 2026-12-14 | Proje 2027 Ocak'ta da bu repoda takip edilecek mi? (2 kez soruldu; 2026-12-21'de tabloya taşındı — brifingler K-002'ye göre sürüyor) |
 
 ### H. Risk, engel ve takvim (23 soru)
 
@@ -332,4 +337,4 @@
 
 ---
 
-*Son güncelleme: 2026-12-14*
+*Son güncelleme: 2026-12-21*
